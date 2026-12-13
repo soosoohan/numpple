@@ -74,8 +74,37 @@ body {
     padding: 10px;
     min-height: 100vh;       /* 추가 */
 }
-.back-button { position: fixed; top: max(48px, env(safe-area-inset-top) + 20px); left: 22px; width: 44px; height: 44px; padding: 0; font-size: 1.8em; font-weight: bold; 
-      background-color: #CFF9FF;
+
+.toolbar {
+  position: relative;
+  margin: 0 auto;   
+  padding: 6px 15px;    
+  background: transparent;
+  border: none;
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  }
+
+.toolbar h1 {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 2.6rem);
+line-height: 1;
+  white-space: nowrap;
+}
+
+.back-button { 
+  display: flex;
+  margin-left: 15px;
+  width: 44px; height: 44px; padding: 0; font-size: 1.8em; 
+  font-weight: bold; 
+            background-color: #CFF9FF;
     color: #0A6A79;
   border-radius: 12px; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;z-index: 100;}
 .back-button:hover {
@@ -118,7 +147,6 @@ body {
 }
 .score-card h3 {
     margin: 0 0 6px;
-    font-size: clamp(1rem, 3.3vw, 1.3rem); /*영어*/
     font-size: clamp(1.1rem, 3.8vw, 1.5rem); /*한글*/
     white-space: nowrap;
     text-align: center;
@@ -171,9 +199,6 @@ margin-top: 30px;
 } 
 }
 @media (max-width: 480px) {  
-.toolbar h1 {
-  font-size: 1.4rem;
-}
  .back-button { width: 40px; height: 40px; font-size: 1.5em; }
     }    
 }

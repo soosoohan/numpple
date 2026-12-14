@@ -543,8 +543,14 @@ if (displayText === '+' || displayText === '-' || displayText === '×' || displa
         });
     };
 
-    const startGame = () => {
-        targetNumber = Number(document.getElementById('targetInput').value);
+  const startGame = () => {
+    const input = document.getElementById('targetInput');
+    let value = Math.floor(Number(input.value));
+    if (!value || value < 1) value = 20;
+    if (value > 999) value = 999;
+    input.value = value;
+    targetNumber = value;
+
         currentRound = 1;
         player1Score = 0;
         player2Score = 0;

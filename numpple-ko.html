@@ -157,7 +157,21 @@ padding: 20px;border-radius: 16px;backdrop-filter: blur(10px);margin: 20px auto 
 .target-input-container label {display: block;font-size: clamp(1rem, 3vw, 1.3rem);color: white;font-weight: bold;margin-bottom: 10px;}
 .target-input-container input {width: 100%;max-width: 200px;padding: 12px;border: 2px solid #add8e6;border-radius: 8px;font-size: clamp(1rem, 3vw, 1.3rem);text-align: center;background: white;}
 .button-container {display: flex;gap: 15px;justify-content: center;width: 100%;}
-.main-game-button {background: rgba(255,255,255,0.9);color: #2e8b8b;padding: 15px 25px;border: none;border-radius: 10px;font-size: clamp(1rem, 3vw, 1.3rem);font-family: 'Pretendard', sans-serif;cursor: pointer;transition: all 0.3s ease;box-shadow: 0 4px 10px rgba(0,0,0,0.2);min-width: 100px;text-align: center;flex: 1;}
+.main-game-button {
+    background: rgba(255,255,255,0.9);
+    color: #2e8b8b;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    font-size: clamp(1rem, 3vw, 1.2rem);
+    font-family: 'Pretendard', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    min-width: 100px;
+    max-width: 220px;
+    text-align: center;
+ }
 .main-game-button:hover {background: #f0f8ff;transform: translateY(-3px);box-shadow: 0 6px 15px rgba(0,0,0,0.3);}
 .main-game-button:disabled {background: rgba(255,255,255,0.5);cursor: not-allowed;transform: none;}
 .hidden {display: none !important;}

@@ -311,12 +311,13 @@ margin-top: 30px;
        <li> Numpple Cho uses only addition (+) and subtraction (-) operations. </li>
        <li> Suitable for students in Grade 2 or above who are comfortable with basic addition and subtraction. </li>
        <li> Arrange various numbers and operation symbols strategically to get close to the target number. </li>
-    </ul>            
+       <li>Default is 20. Or enter your own target number (1-999).</li>
+  </ul>            
 </div>
 <div class="game-menu">
     <div class="target-input-container">
-        <label>🎯 Change target number here.</label>
-        <input id="targetInput" type="number" value="20" min="1" max="100" />
+        <label>🎯 target number</label>
+   <input id="targetInput" type="text" inputmode="numeric" maxlength="3" value="20" />
     </div>
 <div class="button-container">
     <button class="main-game-button" onclick="startGame()">
@@ -525,8 +526,14 @@ margin-top: 30px;
         });
     };
 
-    const startGame = () => {
-        targetNumber = Number(document.getElementById('targetInput').value);
+   const startGame = () => {
+    const input = document.getElementById('targetInput');
+    let value = Math.floor(Number(input.value));
+    if (!value || value < 1) value = 20;
+    if (value > 999) value = 999;
+    input.value = value;
+    targetNumber = value;
+
         currentRound = 1;
         player1Score = 0;
         player2Score = 0;
